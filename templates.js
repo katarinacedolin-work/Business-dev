@@ -1155,15 +1155,17 @@ window.TEMPLATE_LIBRARY = {
       "format": "Word",
       "file": "templates/07 Legal and protection/07.07 Website terms and privacy checklist.docx",
       "stars": {
-        "idea": 0,
-        "launch": 2,
-        "growing": 2,
+        "idea": 1,
+        "launch": 3,
+        "growing": 3,
         "scaling": 3
       },
       "essential": [
+        "launch",
+        "growing",
         "scaling"
       ],
-      "stage": "scaling"
+      "stage": "launch"
     },
     {
       "id": "07.08",
